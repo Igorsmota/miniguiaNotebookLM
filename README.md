@@ -1,5 +1,6 @@
 # miniguiaNotebookLM
 ## Educação Financeira Introdutória usando YouTube como Fonte
+Link de acesso - https://notebooklm.google.com/notebook/a3552616-216f-4cfb-904e-6cef35ead02b
 
 ## 📌 Sobre o Projeto
 
